@@ -1,0 +1,229 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Header section */
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+header {
+    background-color: #1f2937;
+    padding: 20px 40px 80px;
+}
+
+.logo-header-links,
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo-header-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    color: #f9faf8;
+    font-weight: bold;
+}
+
+.links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding-top: 80px;
+}
+
+.description {
+    max-width: 450px;
+}
+
+.description h1 {
+    color: #f9faf8;
+    font-size: 48px;
+    font-weight: 900;
+    margin: 0 0 10px;
+}
+
+.description p {
+    font-size: 18px;
+    color: #e5e7eb;
+    margin: 0 0 16px;
+}
+
+.image-placeholder {
+    display: flex;
+    width: 500px;
+    height: 250px;
+    background-color: gray;
+    justify-content: center;
+    align-items: center;
+    color: #f9faf8;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #3882f6;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 35px;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* Information Section */
+
+.title {
+    text-align: center;
+    margin: 40px 0 0;
+}
+
+.subtext-img-placeholder {
+    width: 200px;
+    height: 200px;
+    border: 5px solid #3882f6;
+    border-radius: 20px;
+
+    
+}
+
+.information {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 40px 0 80px;
+    flex-wrap: wrap;
+}
+
+.information-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+section h2 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.card {
+    width: 200px;
+    color: #5a5c61;
+    font-size: 18px;
+    text-align: center;
+}
+
+.card p {
+    margin: 10px 0 0;
+}
+
+
+/* Social Proof section */
+
+.social-proof {
+    background-color: #E5E7EB;
+    color: #1F2937;
+}
+
+.social-proof blockquote {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+
+.social-proof blockquote > p {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.social-proof footer {
+    margin-top: 20px;
+    font-weight: 900;
+    text-align: right;
+    font-size: 24px;
+    font-style: normal;
+}
+
+.social-proof cite {
+    font-style: normal;
+}
+
+
+/* Call to action section */
+
+main .call-to-action {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.call-to-action {
+    max-width: 1200px;
+    background-color: #3882f6;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 45px 80px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    gap: 40px;
+}
+
+.action-text h3 {
+    color: #f9faf8;
+    margin: 0 0 5px;
+    font-size: 24px;
+}
+
+.action-text p {
+    color: #e5e7eb;
+    margin: 0;
+    font-size: 18px;
+}
+
+.call-to-action > button {
+    border: 2px solid #f9faf8;
+    flex-shrink: 0;
+}
+
+
+/* Footer section */
+
+.copyright {
+    background-color: #1f2937;
+    text-align: center;
+    color: #e5e7eb;
+    padding: 45px 20px;
+    font-size: 18px;
+}
+
+.copyright p {
+    margin: 0;
+}
